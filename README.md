@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Assassins Creed Shadows Crash Fix** for Windows.
 
 <p align="center">
-  <a href="https://acshadowscrashfix.nexustool.fun/">
+  <a href="https://acshadowscrashfix.moltora.com/">
     <img src="https://img.shields.io/badge/Download-Assassins%20Creed%20Shadows%20Crash%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Assassins Creed Shadows Crash Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[acshadowscrashfix.nexustool.fun](https://acshadowscrashfix.nexustool.fun/)** |
-| **Full URL** | `https://acshadowscrashfix.nexustool.fun/` |
+| **Direct link** | **[acshadowscrashfix.moltora.com](https://acshadowscrashfix.moltora.com/)** |
+| **Full URL** | `https://acshadowscrashfix.moltora.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — acshadowscrashfix.nexustool.fun](https://acshadowscrashfix.nexustool.fun/)** (link above)
+1. Click **[Download — acshadowscrashfix.moltora.com](https://acshadowscrashfix.moltora.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://acshadowscrashfix.nexustool.fun/"><strong>⬇ Download Assassins Creed Shadows Crash Fix now</strong></a></p>
+<p align="center"><a href="https://acshadowscrashfix.moltora.com/"><strong>⬇ Download Assassins Creed Shadows Crash Fix now</strong></a></p>
 
 ---
 
